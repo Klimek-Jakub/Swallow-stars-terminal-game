@@ -1,0 +1,16 @@
+# Compiled binary
+main
+*.o
+*.out
+
+# Debug symbols (macOS)
+*.dSYM/
+
+# Score file created by the game
+ranking.txt
+
+# Editor
+.vscode/
+
+# macOS
+.DS_Store
