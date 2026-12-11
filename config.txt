@@ -1,0 +1,185 @@
+level_ID 1
+seed 676
+star_to_collect 3
+time_limit 100
+BIRD_SPEED_MIN 1
+BIRD_SPEED_MAX 5
+SPAWN_RATE_HUNTER 1
+p_s 1
+p_time 5
+p_live 5
+tik 700
+b 1
+
+NUM_of_hunter_template 2
+
+TEMPLATE_ID 0
+WIDTH 2
+HEIGHT 1
+SHAPE
+==
+SPEED 1.0
+BOUNCES 2
+DAMAGE 5
+COLOR 1
+
+TEMPLATE_ID 1
+WIDTH 1
+HEIGHT 2
+SHAPE
+I
+I
+SPEED 1.0
+BOUNCES 2
+DAMAGE 5
+COLOR 1
+
+
+level_ID 2
+seed 697
+star_to_collect 4
+time_limit 90
+BIRD_SPEED_MIN 1
+BIRD_SPEED_MAX 5
+SPAWN_RATE_HUNTER 2
+p_s 2
+p_time 6
+p_live 6
+tik 650
+b 1
+
+NUM_of_hunter_template 1
+
+TEMPLATE_ID 0
+WIDTH 2
+HEIGHT 2
+SHAPE
+OO
+OO
+SPEED 2.0
+BOUNCES 3
+DAMAGE 10
+COLOR 2
+
+
+level_ID 3
+seed 687
+star_to_collect 5
+time_limit 85
+BIRD_SPEED_MIN 1
+BIRD_SPEED_MAX 4
+SPAWN_RATE_HUNTER 3
+p_s 3
+p_time 7
+p_live 7
+tik 550
+b 3
+
+NUM_of_hunter_template 2
+
+TEMPLATE_ID 0
+WIDTH 2
+HEIGHT 2
+SHAPE
+OO
+OO
+SPEED 2.0
+BOUNCES 3
+DAMAGE 10
+COLOR 3
+
+TEMPLATE_ID 1
+WIDTH 3
+HEIGHT 1
+SHAPE
+XXX
+SPEED 2.0
+BOUNCES 3
+DAMAGE 10
+COLOR 3
+
+
+level_ID 4
+seed 622
+star_to_collect 8
+time_limit 80
+BIRD_SPEED_MIN 1
+BIRD_SPEED_MAX 4
+SPAWN_RATE_HUNTER 4
+p_s 4
+p_time 8
+p_live 8
+tik 500
+b 4
+
+NUM_of_hunter_template 2
+
+TEMPLATE_ID 0
+WIDTH 2
+HEIGHT 2
+SHAPE
+OO
+OO
+SPEED 3.0
+BOUNCES 3
+DAMAGE 10
+COLOR 3
+
+TEMPLATE_ID 1
+WIDTH 3
+HEIGHT 1
+SHAPE
+XXX
+SPEED 3.0
+BOUNCES 3
+DAMAGE 10
+COLOR 3
+
+
+level_ID 5
+seed 673
+star_to_collect 10
+time_limit 75
+BIRD_SPEED_MIN 1
+BIRD_SPEED_MAX 3
+SPAWN_RATE_HUNTER 4
+p_s 5
+p_time 9
+p_live 9
+tik 400
+b 5
+
+NUM_of_hunter_template 3
+
+TEMPLATE_ID 0
+WIDTH 2
+HEIGHT 2
+SHAPE
+OO
+OO
+SPEED 3.0
+BOUNCES 3
+DAMAGE 10
+COLOR 5
+
+TEMPLATE_ID 1
+WIDTH 3
+HEIGHT 1
+SHAPE
+XXX
+SPEED 3.0
+BOUNCES 3
+DAMAGE 10
+COLOR 5
+
+TEMPLATE_ID 2
+WIDTH 2
+HEIGHT 3
+SHAPE
+##
+##
+##
+SPEED 3.0
+BOUNCES 5
+DAMAGE 10
+COLOR 2
